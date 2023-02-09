@@ -6,7 +6,7 @@
 
 3. 編集画面 [huling.org/edit](https://huling.org/edit) にログインして編集を開始:rocket:
 
-## About
+# 言サHP 開発・執筆 Wiki
 
 言サHPの開発に興味を持っていただきありがとうございます !
 
