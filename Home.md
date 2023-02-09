@@ -12,4 +12,4 @@
 
 2. 作成したアカウントを **サークル代表** または **HP担当** に伝え，[開発・執筆チーム](https://github.com/hulinguistics)に参加
 
-3. 編集画面 [huling.org/edit](https://huling.org/edit) にログインして編集を開始:rocket:
+3. 編集画面 [huling.org/edit](https://huling.org/edit) にログインして編集を開始 :rocket:
