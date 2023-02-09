@@ -2,11 +2,9 @@
 
 1. [Join GitHub](https://github.com/join) からGitHubアカウントを作成
 
-2. アカウントを **サークル代表** または **HP担当** にアカウントを伝えて[開発・執筆チーム](https://github.com/hulinguistics)に参加する[^1].
+2. 作成したアカウントを **サークル代表** または **HP担当** に伝え，[開発・執筆チーム](https://github.com/hulinguistics)に参加
 
 3. 編集画面 [huling.org/edit](https://huling.org/edit) にログインして編集を開始:rocket:
-
-[^1]: 伝えられた代表またはHP担当は [メンバー一覧](https://github.com/orgs/hulinguistics/people) から招待する.
 
 ## 言サHP 開発・執筆 Wiki
 
