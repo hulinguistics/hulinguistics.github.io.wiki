@@ -1,4 +1,4 @@
-# 🏝️ 言サHP開発Wiki
+# [🏝️](https://en.wiktionary.org/wiki/wiki#Hawaiian) 言サHP開発Wiki
 
 言サHPの開発に興味を持っていただきありがとうございます !
 
