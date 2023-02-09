@@ -1,6 +1,6 @@
 # [🏝️](https://en.wiktionary.org/wiki/wiki#Hawaiian) 言サHP開発Wiki
 
-言サHPの開発に興味を持っていただきありがとうございます !
+言サHP [huling.org](https://huling.org) の開発に興味を持っていただきありがとうございます !
 
 言サHPの開発に必要な知識と手順について簡単にまとめてあります．
 記事執筆や開発の参考になれば嬉しいです．
