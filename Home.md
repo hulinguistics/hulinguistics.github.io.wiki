@@ -9,9 +9,9 @@
 
 1. [Join GitHub](https://github.com/join) からGitHubアカウントを作成
 
-2. 作成したアカウントを **サークル代表** または **HP担当** に伝え，[開発・執筆チーム](https://github.com/hulinguistics)に参加
+2. 作成したアカウントを **サークル代表** または **HP担当** に伝え，[開発・執筆チーム](https://github.com/orgs/hulinguistics/people)に参加
 
-3. 編集画面 [huling.org/edit](https://huling.org/edit) にログインして編集を開始 :rocket:
+3. `index.html` の[編集画面](https://github.com/hulinguistics/huling/edit/dev/index.html)にアクセスして編集を開始 :rocket:
 
 ## Wiki内記事の案内
 
